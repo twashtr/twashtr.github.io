@@ -1,0 +1,12 @@
+extends: default
+
+configuration:
+  pageTitle: twashtr
+  pageTitleSuffix: ""
+  baseUrl: twashtr.github.io
+  analytics: null
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - .trash
