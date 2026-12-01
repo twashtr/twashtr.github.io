@@ -46,9 +46,9 @@ Only `title` is required. `status` is my depth marker — there is no separate "
 
 ## Table
 
-| Metric | Value | Note |
-| ------ | ----- | ---- |
-| achieved BW | 71% of peak | HBM3 |
+| Metric               | Value       | Note          |
+| -------------------- | ----------- | ------------- |
+| achieved BW          | 71% of peak | HBM3          |
 | arithmetic intensity | 8 FLOP/byte | compute-bound |
 
 ## Code
