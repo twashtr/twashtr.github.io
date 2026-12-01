@@ -31,5 +31,14 @@ plugins:
       position: right
       priority: 40
 
+  - source: "@quartz-community/note-properties"
+    options:
+      includeAll: false
+      includedProperties:
+        - description
+        - tags
+        - aliases
+        - status
+
   - source: "@quartz-community/citations"
     enabled: false
