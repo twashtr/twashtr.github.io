@@ -19,4 +19,4 @@ What breaks when the spectrum decays slowly? That's the case where low-rank appr
 
 Best explanation so far: [Wikipedia — Low-rank approximation](https://en.wikipedia.org/wiki/Low-rank_approximation)
 
-[[ai/index|AI]]
+[AI](/ai/)
