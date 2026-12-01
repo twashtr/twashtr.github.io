@@ -32,9 +32,4 @@ plugins:
       priority: 40
 
   - source: "@quartz-community/citations"
-    enabled: true
-    order: 85
-    options:
-      bibliographyFile: "./bibliography.bib"
-      csl: apa
-      linkCitations: true
+    enabled: false
