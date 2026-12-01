@@ -8,10 +8,10 @@ Notes on things I build and measure — compute, control, and the physics in bet
 
 ## Domains
 
-- [[ai/index|AI]] — models, training, inference, evals
-- [[systems/index|Systems]] — C++, CUDA, kernels, performance
-- [[robotics/index|Robotics]] — control, perception, sim
-- [[space/index|Space]] — GNC, orbital, comms, thermal
+- [AI](/ai/) — models, training, inference, evals
+- [Systems](/systems/) — C++, CUDA, kernels, performance
+- [Robotics](/robotics/) — control, perception, sim
+- [Space](/space/) — GNC, orbital, comms, thermal
 
 ## Fundamentals
 
