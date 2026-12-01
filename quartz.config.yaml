@@ -10,6 +10,7 @@ configuration:
     - templates
     - .obsidian
     - .trash
+    - inbox
 
 plugins:
   - source: "@quartz-community/footer"
@@ -19,3 +20,21 @@ plugins:
         X: https://x.com/twashtr
         Substack: https://twashtr.substack.com
         "Discord Community": null
+
+  - source: "@quartz-community/recent-notes"
+    enabled: true
+    options:
+      limit: 5
+      showTags: true
+      title: Recently updated
+    layout:
+      position: right
+      priority: 40
+
+  - source: "@quartz-community/citations"
+    enabled: true
+    order: 85
+    options:
+      bibliographyFile: "./bibliography.bib"
+      csl: apa
+      linkCitations: true

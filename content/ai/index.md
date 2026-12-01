@@ -1,7 +1,9 @@
 ---
-title: AI & compute
+title: AI
 ---
 
-# AI & compute
+# AI
 
-Kernels, inference, serving, performance. Notes that are still moving.
+Models, training, inference, evals. Anything where the model is the subject.
+
+Nothing here yet.

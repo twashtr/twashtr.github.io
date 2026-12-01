@@ -1,7 +1,9 @@
 ---
-title: Hardware & embedded
+title: Hardware
 ---
 
-# Hardware & embedded
+# Hardware
 
-Firmware, boards, timing, and the things that only show up on a scope.
+Firmware, FPGA, analog, boards, instrumentation. Anything that runs on something you can hold.
+
+Nothing here yet.
