@@ -10,3 +10,12 @@ configuration:
     - templates
     - .obsidian
     - .trash
+
+plugins:
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/twashtr
+        X: https://x.com/twashtr
+        Substack: https://twashtr.substack.com
+        "Discord Community": null
